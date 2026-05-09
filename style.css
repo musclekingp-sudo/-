@@ -1,0 +1,13 @@
+body {
+    font-family: sans-serif;
+ background-color: aqua; 
+}
+
+footer {
+display:flex;
+justify-content:space-around ;
+position:absolute;
+border:5px solid lightcoral ;
+
+
+}
